@@ -30,6 +30,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
 - [📈 Star History](#-star-history)
 - [🤝 How to Contribute](#-how-to-contribute)
+- [💖 Support](#-support)
 - [⚠️ Disclaimer](#️-disclaimer)
 
 ---
@@ -123,6 +124,15 @@ The global **Enterprise Linux Operating System** market is estimated at **$31.8 
 ## 🤝 How to Contribute
 
 Contributions are welcome! Please open a Pull Request to add or update enterprise Linux distributions, open-source fleet tools, or pricing/lifecycle details. Keep descriptions factual and link to official sources.
+
+## 💖 Support
+
+Thank you for exploring **Awesome Enterprise Linux Operating Systems**! 🙏 If you found this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing updates or new enterprise Linux tools
+- 📢 **Sharing** it with your team, sysadmins, SREs, and DevOps community
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) to support ongoing maintenance
 
 ## ⚠️ Disclaimer
 

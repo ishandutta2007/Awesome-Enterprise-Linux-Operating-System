@@ -60,57 +60,57 @@ The global **Enterprise Linux Operating System** market is estimated at **$31.8 
 
 ## 🛠️ Open-Source GitHub Projects
 
-*(Sorted by GitHub stars descending)*
+*(Sorted by GitHub_Stars descending)*
 
-- **[Ansible (`ansible/ansible`)](https://github.com/ansible/ansible)** [![GitHub stars](https://img.shields.io/github/stars/ansible/ansible?style=social&color=white)](https://github.com/ansible/ansible/stargazers)  
+- **[Ansible (`ansible/ansible`)](https://github.com/ansible/ansible)** [![GitHub_Stars](https://img.shields.io/github/stars/ansible/ansible?style=social&color=white)](https://github.com/ansible/ansible/stargazers)  
   Industry-standard open-source agentless IT automation engine written in Python for declarative Linux server hardening, package updates, user management, and multi-tier orchestration over SSH.
 
-- **[NixOS (`NixOS/nixpkgs`)](https://github.com/NixOS/nixpkgs)** [![GitHub stars](https://img.shields.io/github/stars/NixOS/nixpkgs?style=social&color=white)](https://github.com/NixOS/nixpkgs/stargazers)  
+- **[NixOS (`NixOS/nixpkgs`)](https://github.com/NixOS/nixpkgs)** [![GitHub_Stars](https://img.shields.io/github/stars/NixOS/nixpkgs?style=social&color=white)](https://github.com/NixOS/nixpkgs/stargazers)  
   Declarative, reproducible open-source Linux distribution built on the Nix package manager enabling atomic system upgrades, instant rollbacks, and bit-for-bit identical server fleets from a single configuration file.
 
-- **[systemd (`systemd/systemd`)](https://github.com/systemd/systemd)** [![GitHub stars](https://img.shields.io/github/stars/systemd/systemd?style=social&color=white)](https://github.com/systemd/systemd/stargazers)  
+- **[systemd (`systemd/systemd`)](https://github.com/systemd/systemd)** [![GitHub_Stars](https://img.shields.io/github/stars/systemd/systemd?style=social&color=white)](https://github.com/systemd/systemd/stargazers)  
   Foundational open-source system and service manager for modern Linux distributions providing parallel service startup, cgroup resource isolation, `journald` structured logging, and `systemd-boot`.
 
-- **[SaltStack (`saltstack/salt`)](https://github.com/saltstack/salt)** [![GitHub stars](https://img.shields.io/github/stars/saltstack/salt?style=social&color=white)](https://github.com/saltstack/salt/stargazers)  
+- **[SaltStack (`saltstack/salt`)](https://github.com/saltstack/salt)** [![GitHub_Stars](https://img.shields.io/github/stars/saltstack/salt?style=social&color=white)](https://github.com/saltstack/salt/stargazers)  
   Event-driven open-source infrastructure automation and configuration management platform engineered for high-speed remote execution and fleet state enforcement across thousands of Linux nodes.
 
-- **[Cockpit (`cockpit-project/cockpit`)](https://github.com/cockpit-project/cockpit)** [![GitHub stars](https://img.shields.io/github/stars/cockpit-project/cockpit?style=social&color=white)](https://github.com/cockpit-project/cockpit/stargazers)  
+- **[Cockpit (`cockpit-project/cockpit`)](https://github.com/cockpit-project/cockpit)** [![GitHub_Stars](https://img.shields.io/github/stars/cockpit-project/cockpit?style=social&color=white)](https://github.com/cockpit-project/cockpit/stargazers)  
   Modern, lightweight open-source web-based server administration interface developed by Red Hat for inspecting systemd services, storage, networking, containers, and terminal sessions across Linux servers.
 
-- **[OpenZFS (`openzfs/zfs`)](https://github.com/openzfs/zfs)** [![GitHub stars](https://img.shields.io/github/stars/openzfs/zfs?style=social&color=white)](https://github.com/openzfs/zfs/stargazers)  
+- **[OpenZFS (`openzfs/zfs`)](https://github.com/openzfs/zfs)** [![GitHub_Stars](https://img.shields.io/github/stars/openzfs/zfs?style=social&color=white)](https://github.com/openzfs/zfs/stargazers)  
   Advanced open-source copy-on-write filesystem and volume manager bringing atomic OS boot-environment snapshots, transparent Zstd compression, checksummed data integrity, and RAID storage to enterprise Linux servers.
 
-- **[Talos Linux (`siderolabs/talos`)](https://github.com/siderolabs/talos)** [![GitHub stars](https://img.shields.io/github/stars/siderolabs/talos?style=social&color=white)](https://github.com/siderolabs/talos/stargazers)  
+- **[Talos Linux (`siderolabs/talos`)](https://github.com/siderolabs/talos)** [![GitHub_Stars](https://img.shields.io/github/stars/siderolabs/talos?style=social&color=white)](https://github.com/siderolabs/talos/stargazers)  
   Modern, immutable, minimal open-source Linux operating system engineered strictly for Kubernetes—removing SSH, bash, and package managers in favor of a declarative mTLS gRPC API.
 
-- **[Rocky Linux (`rocky-linux/rocky`)](https://github.com/rocky-linux/rocky)** [![GitHub stars](https://img.shields.io/github/stars/rocky-linux/rocky?style=social&color=white)](https://github.com/rocky-linux/rocky/stargazers)  
+- **[Rocky Linux (`rocky-linux/rocky`)](https://github.com/rocky-linux/rocky)** [![GitHub_Stars](https://img.shields.io/github/stars/rocky-linux/rocky?style=social&color=white)](https://github.com/rocky-linux/rocky/stargazers)  
   Flagship community-driven, 1:1 bug-for-bug RHEL-compatible enterprise Linux operating system created by Gregory Kurtzer to ensure a free, open-source production server OS.
 
-- **[Puppet (`puppetlabs/puppet`)](https://github.com/puppetlabs/puppet)** [![GitHub stars](https://img.shields.io/github/stars/puppetlabs/puppet?style=social&color=white)](https://github.com/puppetlabs/puppet/stargazers)  
+- **[Puppet (`puppetlabs/puppet`)](https://github.com/puppetlabs/puppet)** [![GitHub_Stars](https://img.shields.io/github/stars/puppetlabs/puppet?style=social&color=white)](https://github.com/puppetlabs/puppet/stargazers)  
   Battle-tested open-source declarative configuration management tool for enforcing continuous compliance, package baselines, and system state across large-scale enterprise Linux fleets.
 
-- **[The Foreman (`theforeman/foreman`)](https://github.com/theforeman/foreman)** [![GitHub stars](https://img.shields.io/github/stars/theforeman/foreman?style=social&color=white)](https://github.com/theforeman/foreman/stargazers)  
+- **[The Foreman (`theforeman/foreman`)](https://github.com/theforeman/foreman)** [![GitHub_Stars](https://img.shields.io/github/stars/theforeman/foreman?style=social&color=white)](https://github.com/theforeman/foreman/stargazers)  
   Comprehensive open-source lifecycle management platform (upstream of Red Hat Satellite) automating bare-metal PXE provisioning, RPM/DEB repository mirroring, errata patching, and Ansible/Puppet runs.
 
-- **[Gentoo Linux (`gentoo/gentoo`)](https://github.com/gentoo/gentoo)** [![GitHub stars](https://img.shields.io/github/stars/gentoo/gentoo?style=social&color=white)](https://github.com/gentoo/gentoo/stargazers)  
+- **[Gentoo Linux (`gentoo/gentoo`)](https://github.com/gentoo/gentoo)** [![GitHub_Stars](https://img.shields.io/github/stars/gentoo/gentoo?style=social&color=white)](https://github.com/gentoo/gentoo/stargazers)  
   Flexible, source-based open-source Linux meta-distribution powered by Portage—ideal for custom appliance builds, specialized kernel/compiler optimizations, and ChromeOS-style derivative platforms.
 
-- **[bootc (`bootc-dev/bootc`)](https://github.com/bootc-dev/bootc)** [![GitHub stars](https://img.shields.io/github/stars/bootc-dev/bootc?style=social&color=white)](https://github.com/bootc-dev/bootc/stargazers)  
+- **[bootc (`bootc-dev/bootc`)](https://github.com/bootc-dev/bootc)** [![GitHub_Stars](https://img.shields.io/github/stars/bootc-dev/bootc?style=social&color=white)](https://github.com/bootc-dev/bootc/stargazers)  
   Next-generation transactional, in-place bootable container system enabling enterprise Linux OSes to be built, shipped, and atomically updated as standard OCI container images.
 
-- **[SELinux (`SELinuxProject/selinux`)](https://github.com/SELinuxProject/selinux)** [![GitHub stars](https://img.shields.io/github/stars/SELinuxProject/selinux?style=social&color=white)](https://github.com/SELinuxProject/selinux/stargazers)  
+- **[SELinux (`SELinuxProject/selinux`)](https://github.com/SELinuxProject/selinux)** [![GitHub_Stars](https://img.shields.io/github/stars/SELinuxProject/selinux?style=social&color=white)](https://github.com/SELinuxProject/selinux/stargazers)  
   Mandatory Access Control (MAC) security architecture integrated into the Linux kernel and enterprise distributions (RHEL, Fedora, Rocky, AlmaLinux) to enforce strict least-privilege process isolation.
 
-- **[Flatcar Container Linux (`flatcar/Flatcar`)](https://github.com/flatcar/Flatcar)** [![GitHub stars](https://img.shields.io/github/stars/flatcar/Flatcar?style=social&color=white)](https://github.com/flatcar/Flatcar/stargazers)  
+- **[Flatcar Container Linux (`flatcar/Flatcar`)](https://github.com/flatcar/Flatcar)** [![GitHub_Stars](https://img.shields.io/github/stars/flatcar/Flatcar?style=social&color=white)](https://github.com/flatcar/Flatcar/stargazers)  
   CNCF open-source immutable container operating system (continuation of CoreOS Container Linux) featuring atomic A/B OS partition updates, zero-drift `/usr` filesystem, and declarative Ignition provisioning.
 
-- **[Alpine Linux (`alpinelinux/aports`)](https://github.com/alpinelinux/aports)** [![GitHub stars](https://img.shields.io/github/stars/alpinelinux/aports?style=social&color=white)](https://github.com/alpinelinux/aports/stargazers)  
+- **[Alpine Linux (`alpinelinux/aports`)](https://github.com/alpinelinux/aports)** [![GitHub_Stars](https://img.shields.io/github/stars/alpinelinux/aports?style=social&color=white)](https://github.com/alpinelinux/aports/stargazers)  
   Security-oriented, ultra-lightweight open-source Linux distribution built around `musl libc` and `BusyBox` (~5MB base image)—the standard foundation for production Docker containers and embedded routers.
 
-- **[Uyuni (`uyuni-project/uyuni`)](https://github.com/uyuni-project/uyuni)** [![GitHub stars](https://img.shields.io/github/stars/uyuni-project/uyuni?style=social&color=white)](https://github.com/uyuni-project/uyuni/stargazers)  
+- **[Uyuni (`uyuni-project/uyuni`)](https://github.com/uyuni-project/uyuni)** [![GitHub_Stars](https://img.shields.io/github/stars/uyuni-project/uyuni?style=social&color=white)](https://github.com/uyuni-project/uyuni/stargazers)  
   Enterprise-scale open-source Linux configuration, patch, and lifecycle management server (upstream of SUSE Manager) supporting Rocky Linux, AlmaLinux, RHEL, Ubuntu, Debian, and openSUSE fleets.
 
-- **[AlmaLinux Deploy (`AlmaLinux/almalinux-deploy`)](https://github.com/AlmaLinux/almalinux-deploy)** [![GitHub stars](https://img.shields.io/github/stars/AlmaLinux/almalinux-deploy?style=social&color=white)](https://github.com/AlmaLinux/almalinux-deploy/stargazers)  
+- **[AlmaLinux Deploy (`AlmaLinux/almalinux-deploy`)](https://github.com/AlmaLinux/almalinux-deploy)** [![GitHub_Stars](https://img.shields.io/github/stars/AlmaLinux/almalinux-deploy?style=social&color=white)](https://github.com/AlmaLinux/almalinux-deploy/stargazers)  
   Official open-source migration tool for converting CentOS and other RHEL-derived systems in-place to AlmaLinux OS with zero data loss.
 
 ---
